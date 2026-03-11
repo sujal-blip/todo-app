@@ -1,0 +1,45 @@
+body {
+    background-color: #f0f2f5;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.mood-container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 400px;
+}
+
+.mood-container input {
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.mood-container button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #6c63ff;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.mood-container button:hover {
+    background-color: #5548c8;
+}
+
+#mood-output {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
